@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.base.json",
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/monitoring-shell/tsconfig.app.json"
+    }
+  ]
+}
